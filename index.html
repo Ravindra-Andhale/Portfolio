@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Ravindra Portfolio</h1>
+    <div class="header-container">
+        <img src="Pass2.jpg" alt="Profile Photo" class="profile-pic">
+        
+    </div>
+    
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a final year engineering student passionate about web development and Java.</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Java</li>
+        <li>HTML CSS JS</li>
+        <li>MySQL</li>
+        <li>Spring Boot Basics</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Garage Management System</h3>
+        <p>Database based system to manage vehicles and services.</p>
+        <button onclick="showAlert()">View Details</button>
+    </div>
+
+    <div class="card">
+        <h3>Finance Tracker</h3>
+        <p>Track income and expenses using localStorage.</p>
+        <button onclick="showAlert()">View Details</button>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Ravindra | Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
